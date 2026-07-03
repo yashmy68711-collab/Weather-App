@@ -44,18 +44,4 @@ python-weather-app/
 │── README.md
 ```
 
----
 
-## 🔮 Future Improvements
-
-* GUI version
-* 5-day forecast
-* Weather icons
-* Multiple city search
-* Auto location detection
-
----
-
-## 👨‍💻 Author
-
-Made with Python for learning APIs and real-world applications.
